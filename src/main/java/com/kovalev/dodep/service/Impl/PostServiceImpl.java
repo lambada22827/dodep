@@ -1,5 +1,6 @@
-package com.kovalev.dodep.service;
+package com.kovalev.dodep.service.Impl;
 
+import com.kovalev.dodep.service.PostService;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;

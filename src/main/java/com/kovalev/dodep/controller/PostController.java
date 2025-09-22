@@ -1,6 +1,6 @@
 package com.kovalev.dodep.controller;
 
-import com.kovalev.dodep.service.PostServiceImpl;
+import com.kovalev.dodep.service.Impl.PostServiceImpl;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -30,6 +30,7 @@ public class PostController {
         String postContent = "Title: " + title + "\nContent: " + content + "\n";
 
         postServiceImpl.createPost(postContent);
+
         return new ResponseEntity<>("Post created with title: "+ title, HttpStatus.OK);
     }
 }
